@@ -46,6 +46,12 @@ The scripts, configuration files, and settings below are what are and found in t
 
         VRFYBACK_HRS: number is hours to subtract from the cycle date; the resulting date will be used as the verification date (default: 24)
 
+    The "METPLUS SETTINGS" section is for settings relating to the logging output from MET and METplus
+
+        METplus_verbosity: verbosity of the METplus logging; options, in order from most verbose to least verbose, are: NOTSET, DEBUG, INFO, WARNING, ERROR, CRITICAL (default: INFO)
+        MET_verbosity: verbosity of the MET logging; options are from 0-10 with 0 the least verbose and 10 the most verbose (default: 2)
+        log_MET_output_to_METplus: if the METplus log file should capture the MET output (default: yes)
+
 4. Output 
 
 ### Plotting of Statistics - Run Outside the Global Workflow
