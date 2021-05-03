@@ -9,9 +9,9 @@ The scripts, configuration files, and settings below are what are and found in t
 3. The configuration file for the gfsmetp tasks is parm/config/config.metp. Config.metp is set up to run "out-of-the-box" in the global workflow; a user shouldn't need to make any edits to config.metp. However, a user may wish to make changes to various settings if they desire.
 
     The first section contains switches for the 3 types of verification that can be run in the global workflow: 
-1. RUN_GRID2GRID_STEP1 (grid-to-grid verification statistics production, i.e. gfsmetpg2g1 metatask)
-2. RUN_GRID2OBS_STEP1 (grid-to-obs verification statistics production, i.e. gfsmetpg2o1)
-3. RUN_PRECIP_STEP1 (precipitation verification statistics production, i.e. gfsmetppcp1). 
+        1. RUN_GRID2GRID_STEP1 (grid-to-grid verification statistics production, i.e. gfsmetpg2g1 metatask)
+        2. RUN_GRID2OBS_STEP1 (grid-to-obs verification statistics production, i.e. gfsmetpg2o1)
+        3. RUN_PRECIP_STEP1 (precipitation verification statistics production, i.e. gfsmetppcp1). 
 
     The setting "YES" will run the verification. The setting "NO" will not run the verification. If set to "NO" the corresponding metatask will still run, but will have a very short run time as the verification will not actually be run. 
 
