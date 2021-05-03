@@ -6,20 +6,36 @@ The scripts, configuration files, and settings below are what are and found in t
 2. Once a user runs their set up script for the global workflow (ush/rocoto/setup_expt.py or ush/rocoto/setup_expt_fcstonly.py), they can set if METplus verification is to be done or not in their experiment. In config.base, the variable "DO_METP" controls whether the METplus tasks will be incorporated into the workflow XML, and thus if they will run during the experiment. The default setting is "YES". This means the METplus tasks will be incorporated into the workflow XML, and thus run during the experiment by default.
 
     Once the workflow XML has been generated through ush/rocoto/setup_workflow.py or ush/rocoto/setup_workflow_fcstonly.py), the XML will show the task for the METplus verification. METplus verification is only supported for the GFS. The task is "gfsmetp" that has 3 metatasks: gfsmetpg2g1, gfsmetpg2o1, gfsmetppcp1. gfsmetpg2g1 runs the grid-to-grid verification statistics production, gfsmetpg2o1 runs the grid-to-observations verification statistics production, and gfsmetppcp1 runs the precipitation verification statistics production.
-3. The configuration file for the gfsmetp tasks is parm/config/config.metp. Config.metp is set up to run "out-of-the-box" in the global workflow; a user shouldn't need to make any edits to config.metp. However, a user may wish to make changes to various settings if they desire.
+3. The configuration file for the gfsmetp tasks is parm/config/config.metp. Config.metp is set up to run "out-of-the-box" in the global workflow; a user DOES NOT need to make any edits to config.metp. However, a user may wish to make changes to various settings if they desire. The settings are described below.
 
     The first section contains switches for the 3 types of verification that can be run in the global workflow. The setting "YES" will run the verification, and is the default. The setting "NO" will not run the verification. If set to "NO" the corresponding metatask will still run, but will have a very short run time as the verification will not actually be run. 
 
-        RUN_GRID2GRID_STEP1: grid-to-grid verification statistics production, i.e. gfsmetpg2g1
+        RUN_GRID2GRID_STEP1: grid-to-grid verification statistics production, i.e. gfsmetpg2g1 (default: YES)
 
-        RUN_GRID2OBS_STEP1: grid-to-obs verification statistics production, i.e. gfsmetpg2o1
+        RUN_GRID2OBS_STEP1: grid-to-obs verification statistics production, i.e. gfsmetpg2o1 (default: YES)
 
-        RUN_PRECIP_STEP1: precipitation verification statistics production, i.e. gfsmetppcp1
+        RUN_PRECIP_STEP1: precipitation verification statistics production, i.e. gfsmetppcp1 (default: YES)
 
-    The next section EMC_VERIF_GLOBAL SETTINGS is for settings related to the EMC_verif-global code to use when running the tasks.
+    The "EMC_VERIF_GLOBAL SETTINGS" section is for settings related to the EMC_verif-global code to use when running the tasks.
 
-        HOMEverif_global: the GitHub clone or copy of EMC_verif-global to use 
-        VERIF_GLOBALSH: path to the mediator script between the global workflow and EMC_verif-global
+        HOMEverif_global: the GitHub clone or copy of EMC_verif-global to use (default: ${HOMEgfs}/sorc/verif-global.fd)
+        VERIF_GLOBALSH: path to the mediator script between the global workflow and EMC_verif-global (default: $HOMEverif_global/ush/run_verif_global_in_global_workflow.sh)
+
+    The "INPUT DATA SETTINGS" section is for settings related to the input data to be used to verify
+
+        model: name of the model or experiment (default: $PSLOT)
+        model_dir: full path to the online directory containing the model analysis and forecast files; the code will look for the files in ${model_dir}/${model} (default: $ARCDIR/..)
+        model_file_format: template of the model forecast file (default: pgbf{lead?fmt=%2H}.${CDUMP}.{init?fmt=%Y%m%d%H}.grib2)
+        model_hpss_dir: full path to the directory on HPSS; the code will look for the file in ${model_hpss_dir}/${model} (default: $ATARDIR/..)
+        get_data_from_hpss: set to "NO" to not retrieve missing model data from HPSS; set to "YES" to retrieve missing model data from HPSS, NOTE: SETTING THIS TO YES WILL POTENTIALLY INCREASE RUN TIME (default: NO)
+        hpss_walltime: job submission wall time in minutes for jobs to get data from HPSS (default: 10)
+
+    The "OUTPUT SETTINGS" section to is for settings related to the output from the metatasks
+
+        OUTPUTROOT: (default: $RUNDIR/$CDUMP/$CDATE/vrfy/metplus_exp)
+        model_stat_dir: (default: $ARCDIR/..)
+        make_met_data_by: (default: VALID)
+        SENDMETVIEWER: (default: NO)
 
 4. Output  
 
