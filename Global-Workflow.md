@@ -46,11 +46,40 @@ The scripts, configuration files, and settings below are what are and found in t
 
         VRFYBACK_HRS: number is hours to subtract from the cycle date; the resulting date will be used as the verification date (default: 24)
 
-    The "METPLUS SETTINGS" section is for settings relating to the logging output from MET and METplus
+    The "METPLUS SETTINGS" section is for settings related to the logging output from MET and METplus
 
         METplus_verbosity: verbosity of the METplus logging; options, in order from most verbose to least verbose, are: NOTSET, DEBUG, INFO, WARNING, ERROR, CRITICAL (default: INFO)
         MET_verbosity: verbosity of the MET logging; options are from 0-10 with 0 the least verbose and 10 the most verbose (default: 2)
         log_MET_output_to_METplus: if the METplus log file should capture the MET output (default: yes)
+
+    The "GRID-TO-GRID STEP 1" section is for settings related to the grid-to-grid verification statistics production or what is run in the gfsmetpg2g1 metatask
+
+        g2g1_type_list: (default: anom pres sfc)
+        g2g1_anom_truth_name: (default: self_anl)
+        g2g1_anom_truth_file_format: (default: pgbanl.gfs.{valid?fmt=%Y%m%d%H}.grib2)
+        g2g1_anom_fhr_min: (default: $FHMIN_GFS)
+        g2g1_anom_fhr_max: (default: $FHMAX_GFS)
+        g2g1_anom_grid: (default: G002)
+        g2g1_anom_gather_by: (default: VSDB
+        g2g1_pres_truth_name: (default: self_anl)
+        g2g1_pres_truth_file_format: (default: pgbanl.gfs.{valid?fmt=%Y%m%d%H}.grib2)
+        g2g1_pres_fhr_min: (default: FHMIN_GFS)
+        g2g1_pres_fhr_max: (default: FHMAX_GFS)
+        g2g1_pres_grid: (default: G002)
+        g2g1_pres_gather_by: (default: VSDB)
+        g2g1_sfc_truth_name: (default: self_f00)
+        g2g1_sfc_truth_file_format: (default: pgbf00.gfs.{valid?fmt=%Y%m%d%H}.grib2)
+        g2g1_sfc_fhr_min: (default: FHMIN_GFS)
+        g2g1_sfc_fhr_max: (default: FHMAX_GFS)
+        g2g1_sfc_grid: (default: G002)
+        g2g1_sfc_gather_by: (default: VSDB)
+        g2g1_mv_database_name: (default: mv_${PSLOT}_grid2grid_metplus)
+        g2g1_mv_database_group: (default: NOAA NCEP)
+        g2g1_mv_database_desc: (default: Grid-to-grid METplus data for global workflow experiment ${PSLOT})
+
+The "GRID-TO-OBS STEP 1" section is for settings related to the grid-to-observation verification statistics production or what is run in the gfsmetpg2o1 metatask
+
+The "PRECIP STEP 1" section is for settings related to the precipitation verification statistics production or what is run in the gfsmetppcp1 metatask
 
 4. Output 
 
