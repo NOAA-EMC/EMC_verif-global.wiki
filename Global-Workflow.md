@@ -11,11 +11,13 @@ The scripts, configuration files, and settings below are what are and found in t
     The first section contains switches for the 3 types of verification that can be run in the global workflow. The setting "YES" will run the verification, and is the default. The setting "NO" will not run the verification. If set to "NO" the corresponding metatask will still run, but will have a very short run time as the verification will not actually be run. 
 
 
-        1. RUN_GRID2GRID_STEP1 (grid-to-grid verification statistics production, i.e. gfsmetpg2g1)
+        1. RUN_GRID2GRID_STEP1: grid-to-grid verification statistics production, i.e. gfsmetpg2g1
 
-        2. RUN_GRID2OBS_STEP1 (grid-to-obs verification statistics production, i.e. gfsmetpg2o1)
+        2. RUN_GRID2OBS_STEP1: grid-to-obs verification statistics production, i.e. gfsmetpg2o1
 
-        3. RUN_PRECIP_STEP1 (precipitation verification statistics production, i.e. gfsmetppcp1)
+        3. RUN_PRECIP_STEP1: precipitation verification statistics production, i.e. gfsmetppcp1
+
+
 
 4. Output  
 
