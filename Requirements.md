@@ -1,3 +1,5 @@
+No building or compilation is needed of EMC_verif-global. The code can just be cloned from GitHub. However, there are necessary libraries and software needed, as well as built in support for the system you are running on. If you would like to have your system supported, please email the code manager.
+
 EMC_verif-global depends on the following prerequisities to be available on the system:
 * workload management platform / scheduler - LSF or SLURM
 * python version 3.6.3 or greater
