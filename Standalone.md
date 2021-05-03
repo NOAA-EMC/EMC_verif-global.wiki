@@ -1,0 +1,1 @@
+EMC_verif-global standalone
