@@ -39,7 +39,8 @@ The scripts, configuration files, and settings below are what are and found in t
 
         **** IMPORTANT NOTES ABOUT METVIEWER AWS ****
         1. A user MUST have an account on METviewer AWS to be able to send the data. If you do not have an account and would like one please email Perry.Shafran@noaa.gov.
-        2. If you re-run an experiment with the same database name and for the same dates for data that has been previously been loaded into METviewer and would like the new data to be uploaded you MUST delete the database. Attempting to load data to an existing database for dates already in the database will fail as the loading XML doesn't allow duplicate data.
-    4. Output  
+        2. If you re-run an experiment with the same database name and for the same dates for data that has been previously been loaded into METviewer and would like the new data to be uploaded you MUST delete the database. Attempting to load data to an existing database for dates already in the database will fail as the loading XML does not allow duplicate data. 
+
+4. Output  
 
 ### Plotting of Statistics - Run Outside the Global Workflow
