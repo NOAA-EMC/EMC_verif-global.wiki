@@ -5,7 +5,7 @@ The scripts, configuration files, and settings below are what are and found in t
 1. When a user runs sorc/checkout.sh in their global workflow copy, it will clone EMC_verif-global and check out a specific tag. It will be cloned in the sorc directory as verif-global.fd.
 2. Once a user runs their set up script for the global workflow (ush/rocoto/setup_expt.py or ush/rocoto/setup_expt_fcstonly.py), they can set if METplus verification is to be done or not in their experiment. In config.base, the variable "DO_METP" controls whether the METplus tasks will be incorporated into the workflow XML, and thus if they will run during the experiment. The default setting is "YES". This means the METplus tasks will be incorporated into the workflow XML, and thus run during the experiment by default.
 
-Metp tasks are generated for the GFS only. The task is "gfsmetp" that has 3 metatasks: gfsmetpg2g1, gfsmetpg2o1, gfsmetppcp1.  
+    Metp tasks are generated for the GFS only. The task is "gfsmetp" that has 3 metatasks: gfsmetpg2g1, gfsmetpg2o1, gfsmetppcp1.  
 3. The configuration file for the gfsmetp tasks is parm/config/config.metp. 
 4. XML tasks
 5. Output  
