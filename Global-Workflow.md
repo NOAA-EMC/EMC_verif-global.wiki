@@ -79,7 +79,44 @@ The scripts, configuration files, and settings below are what are and found in t
 
 The "GRID-TO-OBS STEP 1" section is for settings related to the grid-to-observation verification statistics production or what is run in the gfsmetpg2o1 metatask
 
+        g2o1_type_list: (default: upper_air conus_sfc)
+        g2o1_upper_air_msg_type_list: (default: ADPUPA)
+        g2o1_upper_air_vhr_list: (default: 00 06 12 18)
+        g2o1_upper_air_fhr_min: (default: $FHMIN_GFS)
+        g2o1_upper_air_fhr_max: (default: 240)
+        g2o1_upper_air_grid: (default: G003)
+        g2o1_upper_air_gather_by: (default: VSDB)
+        g2o1_conus_sfc_msg_type_list: (default: ONLYSF ADPUPA)
+        g2o1_conus_sfc_vhr_list: (default: 00 03 06 09 12 15 18 21)
+        g2o1_conus_sfc_fhr_min: (default: $FHMIN_GFS)
+        g2o1_conus_sfc_fhr_max: (default: 240)
+        g2o1_conus_sfc_grid: (default: G104)
+        g2o1_conus_sfc_gather_by: (default: VSDB)
+        g2o1_polar_sfc_msg_type_list: (default: IABP)
+        g2o1_polar_sfc_vhr_list: (default: 00 03 06 09 12 15 18 21)
+        g2o1_polar_sfc_fhr_min: (default: FHMIN_GFS)
+        g2o1_polar_sfc_fhr_max: (default: 240)
+        g2o1_polar_sfc_grid: (default: G219)
+        g2o1_polar_sfc_gather_by: (default: VSDB)
+        g2o1_prepbufr_data_run_hpss: (default: NO)
+        g2o1_mv_database_name: (default: mv_${PSLOT}_grid2obs_metplus)
+        g2o1_mv_database_group: (default: NOAA NCEP)
+        g2o1_mv_database_desc: (default: Grid-to-obs METplus data for global workflow experiment ${PSLOT})
+
 The "PRECIP STEP 1" section is for settings related to the precipitation verification statistics production or what is run in the gfsmetppcp1 metatask
+
+        precip1_type_list: (default: ccpa_accum24hr)
+        precip1_ccpa_accum24hr_model_bucket: (default: 06)
+        precip1_ccpa_accum24hr_model_var: (default: APCP)
+        precip1_ccpa_accum24hr_model_file_format: (default: pgbf{lead?fmt=%2H}.gfs.{init?fmt=%Y%m%d%H}.grib2)
+        precip1_ccpa_accum24hr_fhr_min: (default: $FHMIN_GFS)
+        precip1_ccpa_accum24hr_fhr_max: (default: 180)
+        precip1_ccpa_accum24hr_grid: (default: G211)
+        precip1_ccpa_accum24hr_gather_by: (default: VSDB)
+        precip1_obs_data_run_hpss: (default: NO)
+        precip1_mv_database_name: (default: mv_${PSLOT}_precip_metplus)
+        precip1_mv_database_group: (default: NOAA NCEP)
+        precip1_mv_database_desc: (default: Precip METplus data for global workflow experiment ${PSLOT})
 
 4. Output 
 
