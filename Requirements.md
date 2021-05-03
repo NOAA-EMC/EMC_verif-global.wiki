@@ -4,6 +4,7 @@ No building or compilation is needed of EMC_verif-global. The code can just be c
 EMC_verif-global depends on the following prerequisities to be available on the system:
 * workload management platform / scheduler - LSF or SLURM
 * python version 3.6.3 or greater
+    1. os
 * MET version 9.1 (https://github.com/dtcenter/MET)
 * METplus version 3.1.1 (https://github.com/dtcenter/METplus)
 * NCEPLIBS-grib_util
