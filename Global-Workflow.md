@@ -10,7 +10,7 @@ The scripts, configuration files, and settings below are what are and found in t
 
     The first section contains switches for the 3 types of verification that can be run in the global workflow: 
 
-        1. RUN_GRID2GRID_STEP1 (grid-to-grid verification statistics production, i.e. gfsmetpg2g1 metatask)
+        1. RUN_GRID2GRID_STEP1 (grid-to-grid verification statistics production, i.e. gfsmetpg2g1)
 
         2. RUN_GRID2OBS_STEP1 (grid-to-obs verification statistics production, i.e. gfsmetpg2o1)
 
