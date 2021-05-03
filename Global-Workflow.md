@@ -32,11 +32,12 @@ The scripts, configuration files, and settings below are what are and found in t
 
     The "OUTPUT SETTINGS" section to is for settings related to the output from the metatasks
 
-        OUTPUTROOT: (default: $RUNDIR/$CDUMP/$CDATE/vrfy/metplus_exp)
-        model_stat_dir: (default: $ARCDIR/..)
-        make_met_data_by: (default: VALID)
-        SENDMETVIEWER: (default: NO)
+        OUTPUTROOT: full path to the directory where the temporary output will be (default: $RUNDIR/$CDUMP/$CDATE/vrfy/metplus_exp)
+        model_stat_dir: full path to the directory where the archive of METplus .stat files should be; the code will put it in ${model_stat_dir}/metplus_data (default: $ARCDIR/..)
+        make_met_data_by: set to "VALID" to treat the verification date as a valid date; set to "INIT" to treat the verification date  as an initialization date (default: VALID)
+        SENDMETVIEWER: set to "YES" to send data to METviewer AWS; set to "NO" to not send data to METviewer AWS(default: NO)
 
+        IMPORTANT NOTES ABOUT METVIEWER AWS
 4. Output  
 
 ### Plotting of Statistics - Run Outside the Global Workflow
