@@ -16,7 +16,7 @@ The scripts, configuration files, and settings below are what are and found in t
 
         3. RUN_PRECIP_STEP1 (precipitation verification statistics production, i.e. gfsmetppcp1)
 
-The setting "YES" will run the verification, and is the default. The setting "NO" will not run the verification. If set to "NO" the corresponding metatask will still run, but will have a very short run time as the verification will not actually be run. 
+    The setting "YES" will run the verification, and is the default. The setting "NO" will not run the verification. If set to "NO" the corresponding metatask will still run, but will have a very short run time as the verification will not actually be run. 
 
 4. Output  
 
