@@ -5,6 +5,21 @@ EMC_verif-global depends on the following prerequisities to be available on the 
 * workload management platform / scheduler - LSF or SLURM
 * python version 3.6.3 or greater
     * os
+    * datetime
+    * sys
+    * calendar
+    * glob
+    * re
+    * subprocess
+    * time
+    * pandas
+    * numpy
+    * matplotlib
+    * logging
+    * warnings
+    * itertools
+    * netCDF4
+    * cartopy
 * MET version 9.1 (https://github.com/dtcenter/MET)
 * METplus version 3.1.1 (https://github.com/dtcenter/METplus)
 * NCEPLIBS-grib_util
