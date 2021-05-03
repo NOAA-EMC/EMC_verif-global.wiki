@@ -3,3 +3,4 @@
 * [Requirements](https://github.com/NOAA-EMC/EMC_verif-global/wiki/Requirements)
 * [Running](https://github.com/NOAA-EMC/EMC_verif-global/wiki/Running)
     * [Standalone](https://github.com/NOAA-EMC/EMC_verif-global/wiki/Standalone)
+    * [Within the Global Workflow](https://github.com/NOAA-EMC/EMC_verif-global/wiki/Within-the-Global-Workflow)
