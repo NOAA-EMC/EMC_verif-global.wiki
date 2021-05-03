@@ -1,14 +1,3 @@
-# EMC_verif-global
-
-This verification code supports verifying the atmospheric component of the Global Forecast System (GFS) using METplus. For more information on METplus, please see https://dtcenter.org/community-code/metplus.
-
-### Code Manager
-Mallory Row - @malloryprow / mallory.row@noaa.gov
-
-For any issues or requests, please email the code manager.
-
-### About EMC_verif-global
-
 This package has been designed to initially recreated all the verification capabilities that were present within the VSDB Global Verification Package:
 1. Grid-to-Grid Verification: The first step in this verification is producing regular and anomalous partial sums for various variables at various pressure levels, as well as surface fields. Gridded model forecasts are verified aganist a gridded analysis. The second step invloves creating statistical plots and scorecard from the archived regular and anomalous partial sum files. Additionally, these plots can be sent, along with a website template, to a web server for easy display.
 2. Grid-to-Observations Verification: The first step in this verification is producing regular partial sums for various variables at various pressure levels, as well as surface fields. Gridded model forecasts are verified aganist observations. The second step invloves creating statistical plots from the archived regular partial sum files. Additionally, these plots can be sent, along with a website template, to a web server for easy display.
