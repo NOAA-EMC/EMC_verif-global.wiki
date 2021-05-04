@@ -118,6 +118,6 @@ The "PRECIP STEP 1" section is for settings related to the precipitation verific
         precip1_mv_database_group: database group for the precipitation database (default: NOAA NCEP)
         precip1_mv_database_desc: description about the database (default: Precip METplus data for global workflow experiment ${PSLOT})
 
-4. Output 
+4. There will be two locations for your output. The first is the temporary location of the running of the "gfsmetp" tasks. That will be found in $OUTPUTROOT. The second is the permanent location of the archive of the MET stat files. That location is found in ${model_stat_dir}/metplus_data. There are various sub-directories beneath that such as the "gather_by" method, verification case, verification type, initialization/valid hour, and model name. In the model directory there should be daily verification files.
 
 ### Plotting of Statistics - Run Outside the Global Workflow
