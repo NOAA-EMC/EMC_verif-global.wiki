@@ -94,7 +94,7 @@ The "GRID-TO-OBS STEP 1" section is for settings related to the grid-to-observat
         g2o1_conus_sfc_gather_by: how to gather/organize the MET .stat files for the archive for "conus_sfc" type; options are VALID, INIT, VSDB (default: VSDB)
         g2o1_polar_sfc_msg_type_list: message type to use from IABP data; options: IABP (default: IABP)
         g2o1_polar_sfc_vhr_list: list of two digit valid hours for "polar_sfc" type (default: 00 03 06 09 12 15 18 21)
-        g2o1_polar_sfc_fhr_min: forecast hour minimum to verify for "polar_sfc" type (default: FHMIN_GFS)
+        g2o1_polar_sfc_fhr_min: forecast hour minimum to verify for "polar_sfc" type (default: $FHMIN_GFS)
         g2o1_polar_sfc_fhr_max: forecast hour maximum to verify for "polar_sfc" type (default: 240)
         g2o1_polar_sfc_grid: verification grid for "polar_sfc" type; options are valid NCEP grids (default: G219)
         g2o1_polar_sfc_gather_by: how to gather/organize the MET .stat files for the archive for "polar_sfc" type; options are VALID, INIT, VSDB (default: VSDB)
@@ -105,18 +105,18 @@ The "GRID-TO-OBS STEP 1" section is for settings related to the grid-to-observat
 
 The "PRECIP STEP 1" section is for settings related to the precipitation verification statistics production or what is run in the gfsmetppcp1 metatask
 
-        precip1_type_list: (default: ccpa_accum24hr)
-        precip1_ccpa_accum24hr_model_bucket: (default: 06)
-        precip1_ccpa_accum24hr_model_var: (default: APCP)
-        precip1_ccpa_accum24hr_model_file_format: (default: pgbf{lead?fmt=%2H}.gfs.{init?fmt=%Y%m%d%H}.grib2)
-        precip1_ccpa_accum24hr_fhr_min: (default: $FHMIN_GFS)
-        precip1_ccpa_accum24hr_fhr_max: (default: 180)
-        precip1_ccpa_accum24hr_grid: (default: G211)
-        precip1_ccpa_accum24hr_gather_by: (default: VSDB)
-        precip1_obs_data_run_hpss: (default: NO)
-        precip1_mv_database_name: (default: mv_${PSLOT}_precip_metplus)
-        precip1_mv_database_group: (default: NOAA NCEP)
-        precip1_mv_database_desc: (default: Precip METplus data for global workflow experiment ${PSLOT})
+        precip1_type_list: list of precipitation verification types to run; options: ccpa_accum24hr (default: ccpa_accum24hr)
+        precip1_ccpa_accum24hr_model_bucket: two digit list of model accumulation bucket to use (default: 06)
+        precip1_ccpa_accum24hr_model_var: model precipitation variable to use; options: APCP, PRATE (default: APCP)
+        precip1_ccpa_accum24hr_model_file_format: template of the model file for "ccpa_accum24hr" type (default: pgbf{lead?fmt=%2H}.gfs.{init?fmt=%Y%m%d%H}.grib2)
+        precip1_ccpa_accum24hr_fhr_min: forecast hour minimum to verify for "ccpa_accum24hr" type (default: $FHMIN_GFS)
+        precip1_ccpa_accum24hr_fhr_max: forecast hour maximum to verify for "ccpa_accum24hr" type (default: 180)
+        precip1_ccpa_accum24hr_grid: verification grid for "ccpa_accum24hr" type; options are valid NCEP grids (default: G211)
+        precip1_ccpa_accum24hr_gather_by: how to gather/organize the MET .stat files for the archive for "ccpa_accum24hr" type; options are VALID, INIT, VSDB  (default: VSDB)
+        precip1_obs_data_run_hpss: set to "YES" to retrieve missing observation files from HPSS; set to "NO" to not retrieve missing from HPSS (default: NO)
+        precip1_mv_database_name: database name for the precipitation data (default: mv_${PSLOT}_precip_metplus)
+        precip1_mv_database_group: database group for the precipitation database (default: NOAA NCEP)
+        precip1_mv_database_desc: description about the database (default: Precip METplus data for global workflow experiment ${PSLOT})
 
 4. Output 
 
