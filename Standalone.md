@@ -16,10 +16,20 @@ The first section contains switches for the verification cases that can be run. 
         RUN_SATELLITE_STEP1: satellite verification statistics production (default: NO)
         RUN_SATELLITE_STEP2: satellite verification statistics graphics production (default: NO)
         RUN_TROPCYC: tropical cyclone verification statistics graphics production (default: NO)
-        RUN_MAPS2D: latitude-longitude and zonal mean graphics comparing variables amongst models (default: NO)
+        RUN_MAPS2D: latitude-longitude and zonal mean graphics comparing variables amongst model forecasts and analyses (default: NO)
         RUN_MAPSDA: latitude-longitude and zonal mean graphics comparing variables for increments and ensemble mean and spread amongst models (default: NO)
 
-Then, follows a section of settings that generally apply to running all the verification types. 
+Then, follows a section of settings that generally apply to running all the verification types. For "list" settings, each entry can be separated by the space, ex. "gfs gfsv16". List variables must contain the same amount of entries as "model_list". The entries match for their index in "model_list", so the first model listed in "model_list" will need its information listed first in "model_dir_list", "model_stat_dir_list", etc.
+
+The "INPUT DATA SETTINGS" section is for settings related to the input data to be used to verify
+
+        model_list: list of model names (default: gfs)
+        model_dir_list: list full paths to the online directory containing the model analysis and forecast files; the code will look for the files in matching indexes in model_list ${model_dir}/${model} (default: /gpfs/dell2/emc/verification/noscrub/emc.verif/global/archive)
+        model_stat_dir_list: list of full paths to the directory where the archive of METplus .stat files should be; the code look for the files in the matching indexes in ${model_stat_dir}/metplus_data (default: /gpfs/dell2/emc/modeling/noscrub/$USER/archive)
+        model_file_format_list: list of template of the model forecast files; the template matches the index in model_list (default: pgbf{lead?fmt=%2H}.gfs.{init?fmt=%Y%m%d%H})
+        model_data_run_hpss: set to "NO" to not retrieve missing model data from HPSS; set to "YES" to retrieve missing model data from HPSS, NOTE: SETTING THIS TO YES WILL POTENTIALLY INCREASE RUN TIME (default: NO)
+        model_hpss_dir_list: list of full paths to the directory on HPSS; the code will look for the files in matching indexes in model_list ${model_hpss_dir}/${model} (default: /NCEPPROD/hpssprod/runhistory)
+        hpss_walltime: job submission wall time in minutes for jobs to get data from HPSS (default: 10)
 
 Finally, each verification type/switch has its own section of settings specifically related to it.
 ## 2. Run
