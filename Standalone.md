@@ -227,13 +227,93 @@ The "PRECIP STEP 2" section is for settings related to the precipitation verific
 
 The "SATELLITE STEP 1" section is for settings related to the satellite verification statistics production
 
+        sat1_type_list: (default: ghrsst_ncei_avhrr_anl)
+        sat1_ghrsst_ncei_avhrr_anl_fcyc_list: (default: 00 06 12 18)
+        sat1_ghrsst_ncei_avhrr_anl_fhr_min: (default: 00)
+        sat1_ghrsst_ncei_avhrr_anl_fhr_max: (default: 168)
+        sat1_ghrsst_ncei_avhrr_anl_grid: (default: G219)
+        sat1_ghrsst_ncei_avhrr_anl_gather_by: (default: VSDB)
+        sat1_ghrsst_ncei_avhrr_anl_sea_ice_thresh: (default: 0.15)
+        sat1_ghrsst_ospo_geopolar_anl_fcyc_list: (default: 00 06 12 18)
+        sat1_ghrsst_ospo_geopolar_anl_fhr_min: (default: 00)
+        sat1_ghrsst_ospo_geopolar_anl_fhr_max: (default: 168)
+        sat1_ghrsst_ospo_geopolar_anl_grid: (default: G219)
+        sat1_ghrsst_ospo_geopolar_anl_gather_by: (default: VSDB)
+        sat1_ghrsst_ospo_geopolar_anl_sea_ice_thresh: (default: 0.15)
+        sat1_mv_database_name: (default: mv_gfs_satellite_metplus_TEST)
+        sat1_mv_database_group: (default: NOAA NCEP)
+        sat1_mv_database_desc: (default: Satellite METplus data for ops. GFS)
+
 The "SATELLITE STEP 2" section is for settings related to the satellite verification statistics graphics production
+
+        sat2_model_plot_name_list: (default: ops_gfs)
+        sat2_type_list=: (default: ghrsst_ncei_avhrr_anl)
+        sat2_ghrsst_ncei_avhrr_anl_gather_by_list: (default: VSDB)
+        sat2_ghrsst_ncei_avhrr_anl_fcyc_list: (default: 00)
+        sat2_ghrsst_ncei_avhrr_anl_fhr_min: (default: 00)
+        sat2_ghrsst_ncei_avhrr_anl_fhr_max: (default: 168)
+        sat2_ghrsst_ncei_avhrr_anl_sea_ice_thresh: (default: 0.15)
+        sat2_ghrsst_ncei_avhrr_anl_event_eq: (default: True)
+        sat2_ghrsst_ncei_avhrr_anl_grid: (default: G003)
+        sat2_ghrsst_ospo_geopolar_anl_gather_by_list: (default: VSDB)
+        sat2_ghrsst_ospo_geopolar_anl_fcyc_list: (default: 00)
+        sat2_ghrsst_ospo_geopolar_anl_fhr_min: (default: 00)
+        sat2_ghrsst_ospo_geopolar_anl_fhr_max: (default: 168)
+        sat2_ghrsst_ospo_geopolar_anl_sea_ice_thresh: (default: 0.15)
+        sat2_ghrsst_ospo_geopolar_anl_event_eq: (default: True)
+        sat2_ghrsst_ospo_geopolar_anl_grid: (default: G003)
 
 The "TROPCYC" section is for settings related to the tropical cyclone verification statistics graphics production
 
+        tropcyc_model_atcf_name_list: (default: AVNO)
+        tropcyc_model_plot_name_list: (default: ops_gfs)
+        tropcyc_storm_list: (default: AL_2020_ALLNAMED EP_2020_ALLNAMED WP_2020_ALLNAMED)
+        tropcyc_fcyc_list: (default: 00 06 12 18)
+        tropcyc_vhr_list: (default: 00 06 12 18)
+        tropcyc_fhr_min: (default: 00)
+        tropcyc_fhr_max: (default: 168)
+        tropcyc_model_file_format_list: (default: ADECK)
+        tropcyc_stat_list: (default: TI)
+        tropcyc_storm_level_list: (default: TD TS HU SD SS TY ST)
+
 The "MAPS2D" section is for settings related to the latitude-longitude and zonal mean graphics comparing variables amongst model forecasts and analyses
 
+        maps2d_model_plot_name_list: (default: ops_gfs)
+        maps2d_latlon_area: (default: -90 90 0 360)
+        maps2d_plot_diff: (default: YES)
+        maps2d_anl_file_format_list: (default: pgbanl.gfs.{valid?fmt=%Y%m%d%H})
+        maps2d_type_list: (default: model2model model2obs)
+        maps2d_model2model_make_met_data_by: (default: INIT)
+        maps2d_model2model_hour_list: (default: 00)
+        maps2d_model2model_forecast_to_plot_list: (default: anl d1 d5 d10)
+        maps2d_model2model_regrid_to_grid: (default: G002)
+        maps2d_model2model_forecast_anl_diff: (default: NO)
+        maps2d_model2obs_make_met_data_by: (default: INIT)
+        maps2d_model2obs_hour_list: (default: 00)
+        maps2d_model2obs_forecast_to_plot_list: (default: anl d1 d5 d10)
+        maps2d_model2obs_regrid_to_grid: (default: G002)
+        maps2d_model2obs_use_ceres: (default: NO)
+        maps2d_model2obs_use_monthly_mean: (default: NO)
+
 The "MAPSDA" section is for settings related to the latitude-longitude and zonal mean graphics comparing variables for increments and ensemble mean and spread amongst models
+
+        mapsda_model_plot_name_list: (default: ops_gfs)
+        mapsda_latlon_area: (default: -90 90 0 360)
+        mapsda_plot_diff: (default: NO)
+        mapsda_type_list: (default: gdas ens)
+        mapsda_gdas_make_met_data_by: (default: VALID)
+        mapsda_gdas_hour_list: (default: 00 06 12 18)
+        mapsda_gdas_regrid_to_grid: (default: G002)
+        mapsda_gdas_guess_hour: (default: 06)
+        mapsda_gdas_model_file_format_list: (default: pgbf{lead?fmt=%2H}.gdas.{init?fmt=%Y%m%d%H})
+        mapsda_gdas_anl_file_format_list: (default: pgbanl.gdas.{valid?fmt=%Y%m%d%H})
+        mapsda_ens_make_met_data_by: (default: INIT)
+        mapsda_ens_hour_list: (default: 00 06 12 18)
+        mapsda_ens_regrid_to_grid: (default: G002)
+        mapsda_ens_guess_hour: (default: 06)
+        mapsda_ens_model_dir_list: (default: /gpfs/dell1/nco/ops/com)
+        mapsda_ens_model_file_format_list: (default: prod/enkfgdas.{init?fmt=%Y%m%d}/{init?fmt=%H}/atmos/gdas.t{init?fmt=%H}z.atmf{lead?fmt=%3H}.ens[mean,spread].nc)
+        mapsda_ens_model_data_run_hpss: (default: YES)
 
 ## 2. Run
 To run, from the top directory users will move to the ush directory. Here is the script *run_verif_global.sh* that runs EMC_verif-global. It takes one run time argument which is the path to the configuration file that the user wishes to run with. If none is given it will default to using config.vrfy. And example run time command may look like below
