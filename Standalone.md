@@ -35,6 +35,13 @@ The "OUTPUT DATA SETTINGS" section is for settings related to the output for run
 
         OUTPUTROOT: full path to the directory where the temporary output will be (default: /gpfs/dell2/stmp/$USER/verif_global_standalone)
 
+The "DATE SETTINGS" section is for settings related the verification dates and how to use them
+
+        start_date: start date of the verification in YYYYMMDD format (default: 20210101)
+        end_date: end date of the verification in YYYYMMDD format (default: 20210101)
+        make_met_data_by: set to "VALID" to treat the verification dates as a valid dates; set to "INIT" to treat the verification dates as an initialization dates (default: VALID)
+        plot_by: set to "VALID" to treat the verification dates as a valid dates; set to "INIT" to treat the verification dates as an initialization dates (default: VALID)
+
 Finally, each verification type/switch has its own section of settings specifically related to it.
 ## 2. Run
 To run, from the top directory users will move to the ush directory. Here is the script *run_verif_global.sh* that runs EMC_verif-global. It takes one run time argument which is the path to the configuration file that the user wishes to run with. If none is given it will default to using config.vrfy. And example run time command may look like below
