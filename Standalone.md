@@ -44,11 +44,18 @@ The "DATE SETTINGS" section is for settings related the verification dates and h
 
 The "WEB SETTINGS" section is for settings related being able to display graphics on a web server
 
-        SEND2WEB: set to "YES" to send graphics to the web; set to "NO" to not send graphics to the web(default: NO)
+        SEND2WEB: set to "YES" to send graphics to the web; set to "NO" to not send graphics to the web (default: NO)
         webhost: hostname of the web server (default: emcrzdm.ncep.noaa.gov)
         webhostid: user ID on the web server (default: $USER)
         webdir: directory on the web server to send the webpage template and graphics to (default: /home/people/emc/www/htdocs/gmb/${webhostid}/METplus/TEST)
 
+The "METPLUS SETTINGS" section is for settings related to the versions and logging output for MET and METplus
+
+        MET_version: the version number of MET to use; options: 9.1 (default: 9.1)
+        METplus_version: the version number of METplus to use; options: 3.1 (default: 3.1)
+        METplus_verbosity: verbosity of the METplus logging; options, in order from most verbose to least verbose, are: NOTSET, DEBUG, INFO, WARNING, ERROR, CRITICAL (default: INFO)
+        MET_verbosity: verbosity of the MET logging; options are from 0-10 with 0 the least verbose and 10 the most verbose (default: 2)
+        log_MET_output_to_METplus: set to "yes" for METplus to capture the MET output in the log; set to "no" for METplus to no capture the MET output in the log (default: yes)
 
 Finally, each verification type/switch has its own section of settings specifically related to it.
 ## 2. Run
