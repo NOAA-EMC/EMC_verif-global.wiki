@@ -37,4 +37,20 @@ To compare to the GFS version 16 data prior to it being in operations (prior 202
 
 ### HERA (NOAA RDHPCS)
 
+To compare to the operational GFS version 16 data (2021 03 22 12Z to present) below are settings to use in your configuration file
+
+        model_list="gfs"
+
+To compare to the GFS version 16 data prior to it being in operations (prior 2021 03 22 12Z) below are settings to use in your configuration file
+
+        model_list="gfsv16"
+
 ### ORION (MSU HPC2)
+
+To compare to the operational GFS version 16 data (2021 03 22 12Z to present) below are settings to use in your configuration file
+
+        model_list="gfs"
+
+To compare to the GFS version 16 data prior to it being in operations (prior 2021 03 22 12Z) below are settings to use in your configuration file
+
+        model_list="gfsv16"
