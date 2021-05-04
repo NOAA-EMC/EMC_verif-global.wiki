@@ -124,6 +124,4 @@ Once the experiment is complete, a user will want to plot the statistical output
 
 Since the code was already checked out within the global workflow under sorc/verif-global.fd, users can use this copy. Users are also welcome to again checkout EMC_verif-global in another location and use that copy.
 
-Regardless of location of the EMC_verif-global being used. Users will need to set up a configuration file. Please see the standalone section on how to run and set up the configuration file. 
-
-Below are some paths that users will want to use in their config for comparing their experiments to the operational GFS or GFS version 16.
+Regardless of location of the EMC_verif-global being used. Users will need to set up a configuration file and run the code. Please see the standalone section on how to run and set up the configuration file at https://github.com/NOAA-EMC/EMC_verif-global/wiki/Standalone. 
