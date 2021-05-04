@@ -200,6 +200,19 @@ The "GRID-TO-OBS STEP 2" section is for settings related to the grid-to-observat
 
 The "PRECIP STEP 1" section is for settings related to the precipitation verification statistics production
 
+        precip1_type_list: list of precipitation verification types to run; options: ccpa_accum24hr (default: ccpa_accum24hr)
+        precip1_ccpa_accum24hr_model_bucket_list: list of two digit model accumulation bucket to use or "continuous" to use the accumulation over the model run; the bucket matches the index in model_list (default: 06)
+        precip1_ccpa_accum24hr_model_var_list: list of the model precipitation variable to use; options: APCP, PRATE; the variable matches the index in model_list (default: APCP)
+        precip1_ccpa_accum24hr_model_file_format_list: list of template of the model file for "ccpa_accum24hr" type; this overrides model_file_format; the template matches the index in model_list (default: pgbf{lead?fmt=%2H}.gfs.{init?fmt=%Y%m%d%H}.grib2)
+        precip1_ccpa_accum24hr_fhr_min: forecast hour minimum to verify for "ccpa_accum24hr" type (default: 0)
+        precip1_ccpa_accum24hr_fhr_max: forecast hour maximum to verify for "ccpa_accum24hr" type (default: 180)
+        precip1_ccpa_accum24hr_grid: verification grid for "ccpa_accum24hr" type; options are valid NCEP grids (default: G211)
+        precip1_ccpa_accum24hr_gather_by: how to gather/organize the MET .stat files for the archive for "ccpa_accum24hr" type; options are   VALID, INIT, VSDB  (default: VSDB)
+        precip1_obs_data_run_hpss: set to "YES" to retrieve missing observation files from HPSS; set to "NO" to not retrieve missing from HPSS (default: NO)
+        precip1_mv_database_name: database name for the precipitation data (default: mv_gfs_precip_metplus_TEST)
+        precip1_mv_database_group: database group for the precipitation database (default: NOAA NCEP)
+        precip1_mv_database_desc: description about the database (default: Precip METplus data for ops. GFS)
+
 The "PRECIP STEP 2" section is for settings related to the precipitation verification statistics graphics production
 
 The "SATELLITE STEP 1" section is for settings related to the satellite verification statistics production
