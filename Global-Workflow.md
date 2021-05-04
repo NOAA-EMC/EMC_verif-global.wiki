@@ -48,7 +48,7 @@ The scripts, configuration files, and settings below are what are and found in t
 
         METplus_verbosity: verbosity of the METplus logging; options, in order from most verbose to least verbose, are: NOTSET, DEBUG, INFO, WARNING, ERROR, CRITICAL (default: INFO)
         MET_verbosity: verbosity of the MET logging; options are from 0-10 with 0 the least verbose and 10 the most verbose (default: 2)
-        log_MET_output_to_METplus: if the METplus log file should capture the MET output (default: yes)
+        log_MET_output_to_METplus: set to "yes" for METplus to capture the MET output in the log; set to "no" for METplus to no capture the MET output in the log (default: yes)
 
     The "GRID-TO-GRID STEP 1" section is for settings related to the grid-to-grid verification statistics production or what is run in the gfsmetpg2g1 metatask
 
