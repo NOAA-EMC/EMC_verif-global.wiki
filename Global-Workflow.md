@@ -104,7 +104,7 @@ The "GRID-TO-OBS STEP 1" section is for settings related to the grid-to-observat
 The "PRECIP STEP 1" section is for settings related to the precipitation verification statistics production or what is run in the gfsmetppcp1 metatask
 
         precip1_type_list: list of precipitation verification types to run; options: ccpa_accum24hr (default: ccpa_accum24hr)
-        precip1_ccpa_accum24hr_model_bucket: two digit list of model accumulation bucket to use (default: 06)
+        precip1_ccpa_accum24hr_model_bucket: two digit model accumulation bucket or "continuous" to use the accumulation over the model run (default: 06)
         precip1_ccpa_accum24hr_model_var: model precipitation variable to use; options: APCP, PRATE (default: APCP)
         precip1_ccpa_accum24hr_model_file_format: template of the model file for "ccpa_accum24hr" type; this overrides model_file_format (default: pgbf{lead?fmt=%2H}.gfs.{init?fmt=%Y%m%d%H}.grib2)
         precip1_ccpa_accum24hr_fhr_min: forecast hour minimum to verify for "ccpa_accum24hr" type (default: $FHMIN_GFS)
