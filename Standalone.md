@@ -31,6 +31,10 @@ The "INPUT DATA SETTINGS" section is for settings related to the input data to b
         model_hpss_dir_list: list of full paths to the directory on HPSS; the code will look for the files in matching indexes in model_list ${model_hpss_dir}/${model} (default: /NCEPPROD/hpssprod/runhistory)
         hpss_walltime: job submission wall time in minutes for jobs to get data from HPSS (default: 10)
 
+The "OUTPUT DATA SETTINGS" section is for settings related to the output for running the verification cases
+
+        OUTPUTROOT: full path to the directory where the temporary output will be (default: /gpfs/dell2/stmp/$USER/verif_global_standalone)
+
 Finally, each verification type/switch has its own section of settings specifically related to it.
 ## 2. Run
 To run, from the top directory users will move to the ush directory. Here is the script *run_verif_global.sh* that runs EMC_verif-global. It takes one run time argument which is the path to the configuration file that the user wishes to run with. If none is given it will default to using config.vrfy. And example run time command may look like below
