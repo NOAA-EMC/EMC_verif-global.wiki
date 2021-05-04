@@ -57,6 +57,17 @@ The "METPLUS SETTINGS" section is for settings related to the versions and loggi
         MET_verbosity: verbosity of the MET logging; options are from 0-10 with 0 the least verbose and 10 the most verbose (default: 2)
         log_MET_output_to_METplus: set to "yes" for METplus to capture the MET output in the log; set to "no" for METplus to no capture the MET output in the log (default: yes)
 
+
+The "DATA DIRECTIVES SETTINGS" section is for settings related to to the data output
+
+        SENDARCH: set to "YES" to save data in model_stat_dir_list directories; set to "NO" to not save data in model_stat_dir_list directories (default: YES)
+        SENDMETVIEWER: set to "YES" to send data to METviewer AWS; set to "NO" to not send data to METviewer AWS (default: NO)
+        KEEPDATA: set to "YES" to keep all data in OUTPUTROOT after successful run; set to "YES" to remove data, except for logs, in OUTPUTROOT after successful run (default: YES)
+        SENDECF: KEEP AS NO (default: NO)
+        SENDCOM: KEEP AS NO (default: NO)
+        SENDDBN: KEEP AS NO (default: NO)
+        SENDDBN_NTC: KEEP AS NO (default: NO)
+
 Finally, each verification type/switch has its own section of settings specifically related to it.
 ## 2. Run
 To run, from the top directory users will move to the ush directory. Here is the script *run_verif_global.sh* that runs EMC_verif-global. It takes one run time argument which is the path to the configuration file that the user wishes to run with. If none is given it will default to using config.vrfy. And example run time command may look like below
