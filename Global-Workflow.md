@@ -1,6 +1,6 @@
 EMC_verif-global has been connected within the Global Workflow to generate statistics for a user's experiment, once the experiment is completed users can run EMC_verif-global outside of the workflow to generate graphics and display them on RZDM.
 
-### Computation of Statistics - Run Within the Global Workflow
+### First - Computation of Statistics - Run Within the Global Workflow
 The scripts, configuration files, and settings below are what are and found in the global workflow (https://github.com/NOAA-EMC/global-workflow) not in EMC_verif-global
 1. When a user runs sorc/checkout.sh in their global workflow copy, it will clone EMC_verif-global and check out a specific tag. It will be cloned in the sorc directory as verif-global.fd. The current tag being checked out by the develop branch of the global workflow is verif_global_v2.0.0.
 2. Once a user runs their set up script for the global workflow (ush/rocoto/setup_expt.py or ush/rocoto/setup_expt_fcstonly.py), they can set if METplus verification is to be done or not in their experiment. In config.base, the variable "DO_METP" controls whether the METplus tasks will be incorporated into the workflow XML, and thus if they will run during the experiment. The default setting is "YES". This means the METplus tasks will be incorporated into the workflow XML, and thus run during the experiment by default.
@@ -120,7 +120,7 @@ The "PRECIP STEP 1" section is for settings related to the precipitation verific
 
 4. There will be two locations for your output. The first is the temporary location of the running of the "gfsmetp" tasks. That will be found in $OUTPUTROOT. The second is the permanent location of the archive of the MET stat files. That location is found in ${model_stat_dir}/metplus_data. There are various sub-directories beneath that such as the "gather_by" method, verification case, verification type, initialization/valid hour, and model name. In the model directory there should be daily verification files.
 
-### Plotting of Statistics - Run Outside the Global Workflow
+### Second - Plotting of Statistics - Run Outside the Global Workflow
 
 Once the experiment is complete, a user will want to plot the statistical output to see where there are improvements or degradations compared to the operational GFS or GFS version 16. For this a user will need to run EMC_verif-global in a standalone way.
 
