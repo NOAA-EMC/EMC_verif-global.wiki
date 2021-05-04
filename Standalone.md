@@ -42,6 +42,14 @@ The "DATE SETTINGS" section is for settings related the verification dates and h
         make_met_data_by: set to "VALID" to treat the verification dates as a valid dates; set to "INIT" to treat the verification dates as an initialization dates (default: VALID)
         plot_by: set to "VALID" to treat the verification dates as a valid dates; set to "INIT" to treat the verification dates as an initialization dates (default: VALID)
 
+The "WEB SETTINGS" section is for settings related being able to display graphics on a web server
+
+        SEND2WEB: set to "YES" to send graphics to the web; set to "NO" to not send graphics to the web(default: NO)
+        webhost: hostname of the web server (default: emcrzdm.ncep.noaa.gov)
+        webhostid: user ID on the web server (default: $USER)
+        webdir: directory on the web server to send the webpage template and graphics to (default: /home/people/emc/www/htdocs/gmb/${webhostid}/METplus/TEST)
+
+
 Finally, each verification type/switch has its own section of settings specifically related to it.
 ## 2. Run
 To run, from the top directory users will move to the ush directory. Here is the script *run_verif_global.sh* that runs EMC_verif-global. It takes one run time argument which is the path to the configuration file that the user wishes to run with. If none is given it will default to using config.vrfy. And example run time command may look like below
