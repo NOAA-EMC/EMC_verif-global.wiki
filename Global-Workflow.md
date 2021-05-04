@@ -121,3 +121,11 @@ The "PRECIP STEP 1" section is for settings related to the precipitation verific
 4. There will be two locations for your output. The first is the temporary location of the running of the "gfsmetp" tasks. That will be found in $OUTPUTROOT. The second is the permanent location of the archive of the MET stat files. That location is found in ${model_stat_dir}/metplus_data. There are various sub-directories beneath that such as the "gather_by" method, verification case, verification type, initialization/valid hour, and model name. In the model directory there should be daily verification files.
 
 ### Plotting of Statistics - Run Outside the Global Workflow
+
+Once the experiment is complete, a user will want to plot the statistical output to see where there are improvements or degradations compared to the operational GFS or GFS version 16. For this a user will need to run EMC_verif-global in a standalone way.
+
+Since the code was already checked out within the global workflow under sorc/verif-global.fd, users can use this copy. Users are also welcome to again checkout EMC_verif-global in another location and use that copy.
+
+Regardless of location of the EMC_verif-global being used. Users will need to set up a configuration file. Please see the standalone section on how to run and set up the configuration file. 
+
+Below are some paths that may be useful to users for comparing their experiments to the operational GFS or GFS version 16.
