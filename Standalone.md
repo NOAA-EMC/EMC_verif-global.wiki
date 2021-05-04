@@ -103,6 +103,43 @@ The "GRID-TO-GRID STEP 1" section is for settings related to the grid-to-grid ve
 
 The "GRID-TO-GRID STEP 2" section is for settings related to the grid-to-grid verification statistics graphics production
 
+        g2g2_model_plot_name_list: list of names to be used for models on the plots; the name matches the index in model_list (default: ops_gfs)
+        g2g2_type_list: list of grid-to-grid verification types to run; options: anom, pres, sfc (default: anom pres sfc)
+        g2g2_anom_truth_name_list: list of model truths used to calculate the statistics for type "anom"; the name matches the index in model_list;  options: self_anl, self_f00, gfs_anl, gfs_f00 (default: self_anl)
+        g2g2_anom_gather_by_list: how the MET .stat files were gathered/organized for the archive for "anom" type; the type matches the index in model_list; options are VALID, INIT, VSDB (default: VSDB)
+        g2g2_anom_fcyc_list: list of two digit initialization hours for "anom" type (default: 00)
+        g2g2_anom_vhr_list: list of two digit valid hours for "anom" type (default: 00)
+        g2g2_anom_fhr_min: forecast hour minimum to plot for "anom" type (default: 00)
+        g2g2_anom_fhr_max: forecast hour maximum to plot for "anom" type (default: 240)
+        g2g2_anom_event_eq: set to "True" to equalize data across the models (i.e. compare available data) for "anom" type; set to "False" to display all available data for "anom" type (default: True)
+        g2g2_anom_grid: verification grid for "anom" type; options are valid NCEP grids (default: G002)
+        g2g2_pres_truth_name_list: list of model truths used to calculate the statistics for type "pres"; the name matches the index in model_list;  options: self_anl, self_f00, gfs_anl, gfs_f00 (default: self_anl)
+        g2g2_pres_gather_by_list: how the MET .stat files were gathered/organized for the archive for "pres" type; the type matches the index in model_list; options are VALID, INIT, VSDB (default: VSDB)
+        g2g2_pres_fcyc_list: list of two digit initialization hours for "pres" type (default: 00)
+        g2g2_pres_vhr_list: list of two digit valid hours for "pres" type (default: 00)
+        g2g2_pres_fhr_min: forecast hour minimum to plot for "pres" type (default: 00)
+        g2g2_pres_fhr_max: forecast hour maximum to plot for "pres" type (default: 240)
+        g2g2_pres_event_eq: set to "True" to equalize data across the models (i.e. compare available data) for "pres" type; set to "False" to display all available data for "pres" type (default: True)
+        g2g2_pres_grid: verification grid for "pres" type; options are valid NCEP grids (default: G002)
+        g2g2_sfc_truth_name_list: list of model truths used to calculate the statistics for type "sfc"; the name matches the index in model_list;  options: self_anl, self_f00, gfs_anl, gfs_f00 (default: self_f00)
+        g2g2_sfc_gather_by_list: how the MET .stat files were gathered/organized for the archive for "pres" type; the type matches the index in model_list; options are VALID, INIT, VSDB (default: VSDB)
+        g2g2_sfc_fcyc_list: list of two digit initialization hours for "sfc" type (default: 00)
+        g2g2_sfc_vhr_list: list of two digit valid hours for "sfc" type (default: 00)
+        g2g2_sfc_fhr_min: forecast hour minimum to plot for "sfc" type (default: 00)
+        g2g2_sfc_fhr_max: forecast hour maximum to plot for "sfc" type (default: 240)
+        g2g2_sfc_event_eq: set to "True" to equalize data across the models (i.e. compare available data) for "sfc" type; set to "False" to display all available data for "sfc" type (default: True)
+        g2g2_sfc_grid: verification grid for "sfc" type; options are valid NCEP grids (default: G002)
+        g2g2_make_scorecard: set to "YES" to produce a scorecard between first two models in model_list; set to "NO" to not produce a scorecard between first two models in model_list (default: NO)
+        g2g2_sc_mv_database_list: list of database names on METviewer (default: mv_gfs_grid2grid_metplus_TEST)
+        g2g2_sc_valid_start_date: valid start date for the scorecard in YYYYMMDD format (default: 20190101)
+        g2g2_sc_valid_end_date: valid end date for the scorecard in YYYYMMDD format (default: 20190105)
+        g2g2_sc_fcyc_list: list of two digit initialization hours for the scorecard (default: 00)
+        g2g2_sc_vhr_list: list of two digit valid hours for the scorecard (default: 00)
+
+        **** IMPORTANT NOTES ABOUT THE SCORECARD AND METVIEWER AWS ****
+        1. A user MUST have an account on METviewer AWS to be able to create a scorecard. If you do not have an account and would like one please email Perry.Shafran@noaa.gov.
+        2. The MET .stat files must have been previously loaded on to METviewer in the listed databases to produce a scorecard.
+
 The "GRID-TO-OBS STEP 1" section is for settings related to the grid-to-observations verification statistics production
 
 The "GRID-TO-OBS STEP 2" section is for settings related to the grid-to-observations verification statistics graphics production
