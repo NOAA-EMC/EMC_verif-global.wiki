@@ -60,15 +60,38 @@ The "METPLUS SETTINGS" section is for settings related to the versions and loggi
 
 The "DATA DIRECTIVES SETTINGS" section is for settings related to to the data output
 
-        SENDARCH: set to "YES" to save data in model_stat_dir_list directories; set to "NO" to not save data in model_stat_dir_list directories (default: YES)
-        SENDMETVIEWER: set to "YES" to send data to METviewer AWS; set to "NO" to not send data to METviewer AWS (default: NO)
+        SENDARCH: set to "YES" to save data in model_stat_dir_list directories; set to "NO" to not save data in model_stat_dir_list directories; used only in STEP1 jobs (default: YES)
+        SENDMETVIEWER: set to "YES" to send data to METviewer AWS; set to "NO" to not send data to METviewer AWS; used only in STEP1 jobs (default: NO)
         KEEPDATA: set to "YES" to keep all data in OUTPUTROOT after successful run; set to "YES" to remove data, except for logs, in OUTPUTROOT after successful run (default: YES)
         SENDECF: KEEP AS NO (default: NO)
         SENDCOM: KEEP AS NO (default: NO)
         SENDDBN: KEEP AS NO (default: NO)
         SENDDBN_NTC: KEEP AS NO (default: NO)
 
-Finally, each verification type/switch has its own section of settings specifically related to it.
+Finally, each verification case/switch has its own section of settings specifically related to it. List variables must contain the same amount of entries as "model_list". The entries match for their index in "model_list", so the first model listed in "model_list" will need its information listed first in "model_dir_list", "model_stat_dir_list", etc.
+
+The "GRID-TO-GRID STEP 1" section is for settings related to the grid-to-grid verification statistics production
+
+The "GRID-TO-GRID STEP 2" section is for settings related to the grid-to-grid verification statistics graphics production
+
+The "GRID-TO-OBS STEP 1" section is for settings related to the grid-to-observations verification statistics production
+
+The "GRID-TO-OBS STEP 2" section is for settings related to the grid-to-observations verification statistics graphics production
+
+The "PRECIP STEP 1" section is for settings related to the precipitation verification statistics production
+
+The "PRECIP STEP 2" section is for settings related to the precipitation verification statistics graphics production
+
+The "SATELLITE STEP 1" section is for settings related to the satellite verification statistics production
+
+The "SATELLITE STEP 2" section is for settings related to the satellite verification statistics graphics production
+
+The "TROPCYC" section is for settings related to the tropical cyclone verification statistics graphics production
+
+The "MAPS2D" section is for settings related to the latitude-longitude and zonal mean graphics comparing variables amongst model forecasts and analyses
+
+The "MAPSDA" section is for settings related to the latitude-longitude and zonal mean graphics comparing variables for increments and ensemble mean and spread amongst models
+
 ## 2. Run
 To run, from the top directory users will move to the ush directory. Here is the script *run_verif_global.sh* that runs EMC_verif-global. It takes one run time argument which is the path to the configuration file that the user wishes to run with. If none is given it will default to using config.vrfy. And example run time command may look like below
 ```
