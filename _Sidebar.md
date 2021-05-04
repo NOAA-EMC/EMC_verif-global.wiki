@@ -4,3 +4,4 @@
 * [Running](https://github.com/NOAA-EMC/EMC_verif-global/wiki/Running)
     * [Standalone](https://github.com/NOAA-EMC/EMC_verif-global/wiki/Standalone)
     * [Global Workflow](https://github.com/NOAA-EMC/EMC_verif-global/wiki/Global-Workflow)
+* [Useful Configuration Paths and Settings](https://github.com/NOAA-EMC/EMC_verif-global/wiki/Useful-Configuration-Paths-and-Settings)
