@@ -265,20 +265,20 @@ The "SATELLITE STEP 2" section is for settings related to the satellite verifica
 
 The "TROPCYC" section is for settings related to the tropical cyclone verification statistics graphics production
 
-        tropcyc_model_atcf_name_list: (default: AVNO)
-        tropcyc_model_plot_name_list: (default: ops_gfs)
-        tropcyc_storm_list: (default: AL_2020_ALLNAMED EP_2020_ALLNAMED WP_2020_ALLNAMED)
-        tropcyc_fcyc_list: (default: 00 06 12 18)
-        tropcyc_vhr_list: (default: 00 06 12 18)
-        tropcyc_fhr_min: (default: 00)
-        tropcyc_fhr_max: (default: 168)
-        tropcyc_model_file_format_list: (default: ADECK)
-        tropcyc_stat_list: (default: TI)
-        tropcyc_storm_level_list: (default: TD TS HU SD SS TY ST)
+        tropcyc_model_atcf_name_list: list of the 4 letter ATCF identifier for the models; the identifier matches the index in model_list (default: AVNO)
+        tropcyc_model_plot_name_list: list of names to be used for models on the plots; the name matches the index in model_list (default: ops_gfs)
+        tropcyc_storm_list: list of storms to verify in the format BASIN_YEAR_NAME; options for basin: AL, EP, CP, WP; options for year: 2018, 2019, 2020; options for name: any storm name or use "ALLNAMED" for all named storms for a year (default: AL_2020_ALLNAMED EP_2020_ALLNAMED WP_2020_ALLNAMED)
+        tropcyc_fcyc_list: list of two digit initialization hours (default: 00 06 12 18)
+        tropcyc_vhr_list: list of two digit valid hours (default: 00 06 12 18)
+        tropcyc_fhr_min: forecast hour minimum to verify/plot (default: 00)
+        tropcyc_fhr_max: forecast hour maximum to verify/plot (default: 168)
+        tropcyc_model_file_format_list: list of template of the track model file; this overrides model_file_format; the template matches the index in model_list; to use the NHC ADECK file use "ADECK" (default: ADECK)
+        tropcyc_stat_list: list of statistics from MET's tc_stat to plot; see MET's README_TC for examples (default: TI)
+        tropcyc_storm_level_list: list of TC development levels to verify; column TY, see https://www.nrlmry.navy.mil/atcf_web/docs/database/new/abrdeck.html (default: TD TS HU SD SS TY ST)
 
 The "MAPS2D" section is for settings related to the latitude-longitude and zonal mean graphics comparing variables amongst model forecasts and analyses
 
-        maps2d_model_plot_name_list: (default: ops_gfs)
+        maps2d_model_plot_name_list: list of names to be used for models on the plots; the name matches the index in model_list (default: ops_gfs)
         maps2d_latlon_area: (default: -90 90 0 360)
         maps2d_plot_diff: (default: YES)
         maps2d_anl_file_format_list: (default: pgbanl.gfs.{valid?fmt=%Y%m%d%H})
@@ -297,7 +297,7 @@ The "MAPS2D" section is for settings related to the latitude-longitude and zonal
 
 The "MAPSDA" section is for settings related to the latitude-longitude and zonal mean graphics comparing variables for increments and ensemble mean and spread amongst models
 
-        mapsda_model_plot_name_list: (default: ops_gfs)
+        mapsda_model_plot_name_list: list of names to be used for models on the plots; the name matches the index in model_list (default: ops_gfs)
         mapsda_latlon_area: (default: -90 90 0 360)
         mapsda_plot_diff: (default: NO)
         mapsda_type_list: (default: gdas ens)
