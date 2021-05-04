@@ -39,8 +39,8 @@ The "DATE SETTINGS" section is for settings related the verification dates and h
 
         start_date: start date of the verification in YYYYMMDD format (default: 20210101)
         end_date: end date of the verification in YYYYMMDD format (default: 20210101)
-        make_met_data_by: set to "VALID" to treat the verification dates as a valid dates; set to "INIT" to treat the verification dates as an initialization dates (default: VALID)
-        plot_by: set to "VALID" to treat the verification dates as a valid dates; set to "INIT" to treat the verification dates as an initialization dates (default: VALID)
+        make_met_data_by: set to "VALID" to treat the verification dates as valid dates; set to "INIT" to treat the verification dates as initialization dates (default: VALID)
+        plot_by: set to "VALID" to treat the verification dates as valid dates; set to "INIT" to treat the verification dates as initialization dates (default: VALID)
 
 The "WEB SETTINGS" section is for settings related being able to display graphics on a web server
 
@@ -71,6 +71,35 @@ The "DATA DIRECTIVES SETTINGS" section is for settings related to to the data ou
 Finally, each verification case/switch has its own section of settings specifically related to it. List variables must contain the same amount of entries as "model_list". The entries match for their index in "model_list", so the first model listed in "model_list" will need its information listed first in "model_dir_list", "model_stat_dir_list", etc.
 
 The "GRID-TO-GRID STEP 1" section is for settings related to the grid-to-grid verification statistics production
+
+        g2g1_type_list: list of grid-to-grid verification types to run; options: anom, pres, sfc (default: anom pres sfc)
+        g2g1_anom_truth_name: truth to use for "anom" type; options: self_anl, self_f00, gfs_anl, gfs_f00 (default: self_anl)
+        g2g1_anom_truth_file_format_list: template of the truth file for "anom" type; the template matches the index in model_list (default: pgbanl.gfs.{valid?fmt=%Y%m%d%H}.grib2)
+        g2g1_anom_fcyc_list: list of two digit initialization hours for "anom" type (default: 00 06 12 18)
+        g2g1_anom_vhr_list: list of two digit valid hours for "anom" type (default: 00 06 12 18)
+        g2g1_anom_fhr_min: forecast hour minimum to verify for "anom" type (default: 0)
+        g2g1_anom_fhr_max: forecast hour maximum to verify for "anom" type (default: 384)
+        g2g1_anom_grid: verification grid for "anom" type; options are valid NCEP grids (default: G002)
+        g2g1_anom_gather_by: how to gather/organize the MET .stat files for the archive for "anom" type; options are VALID, INIT, VSDB (default: VSDB)
+        g2g1_pres_truth_name: truth to use for "pres" type; options: self_anl, self_f00, gfs_anl, gfs_f00 (default: self_anl)
+        g2g1_pres_truth_file_format_list: template of the truth file for "pres" type; the template matches the index in model_list (default: pgbanl.gfs.{valid?fmt=%Y%m%d%H}.grib2)
+        g2g1_pres_fcyc_list: list of two digit initialization hours for "pres" type (default: 00 06 12 18)
+        g2g1_pres_vhr_list: list of two digit valid hours for "pres" type (default: 00 06 12 18)
+        g2g1_pres_fhr_min: forecast hour minimum to verify for "pres" type (default: FHMIN_GFS)
+        g2g1_pres_fhr_max: forecast hour maximum to verify for "pres" type (default: FHMAX_GFS)
+        g2g1_pres_grid: verification grid for "pres" type; options are valid NCEP grids (default: G002)
+        g2g1_pres_gather_by: how to gather/organize the MET .stat files for the archive for "pres" type; options are VALID, INIT, VSDB (default: VSDB)
+        g2g1_sfc_truth_name: truth to use for "sfc" type (default: self_f00)
+        g2g1_sfc_truth_file_format_list: template of the truth file for "sfc" type; the template matches the index in model_list (default: pgbf00.gfs.{valid?fmt=%Y%m%d%H}.grib2)
+        g2g1_sfc_fcyc_list: list of two digit initialization hours for "sfc" type (default: 00 06 12 18)
+        g2g1_sfc_vhr_list: list of two digit valid hours for "sfc" type (default: 00 06 12 18)
+        g2g1_sfc_fhr_min: forecast hour minimum to verify for "sfc" type (default: FHMIN_GFS)
+        g2g1_sfc_fhr_max: forecast hour maximum to verify for "sfc" type (default: FHMAX_GFS)
+        g2g1_sfc_grid: verification grid for "sfc" type; options are valid NCEP grids (default: G002)
+        g2g1_sfc_gather_by: how to gather/organize the MET .stat files for the archive for "sfc" type; options are VALID, INIT, VSDB (default: VSDB)
+        g2g1_mv_database_name: database name for the grid-to-grid data (default: mv_gfs_grid2grid_metplus_TEST)
+        g2g1_mv_database_group: database group for the grid-to-grid database (default: NOAA NCEP)
+        g2g1_mv_database_desc: description about the database (default: Grid-to-grid METplus data for ops. GFS)
 
 The "GRID-TO-GRID STEP 2" section is for settings related to the grid-to-grid verification statistics graphics production
 
