@@ -108,7 +108,7 @@ The "PRECIP STEP 1" section is for settings related to the precipitation verific
         precip1_type_list: list of precipitation verification types to run; options: ccpa_accum24hr (default: ccpa_accum24hr)
         precip1_ccpa_accum24hr_model_bucket: two digit list of model accumulation bucket to use (default: 06)
         precip1_ccpa_accum24hr_model_var: model precipitation variable to use; options: APCP, PRATE (default: APCP)
-        precip1_ccpa_accum24hr_model_file_format: template of the model file for "ccpa_accum24hr" type (default: pgbf{lead?fmt=%2H}.gfs.{init?fmt=%Y%m%d%H}.grib2)
+        precip1_ccpa_accum24hr_model_file_format: template of the model file for "ccpa_accum24hr" type; this overrides model_file_format (default: pgbf{lead?fmt=%2H}.gfs.{init?fmt=%Y%m%d%H}.grib2)
         precip1_ccpa_accum24hr_fhr_min: forecast hour minimum to verify for "ccpa_accum24hr" type (default: $FHMIN_GFS)
         precip1_ccpa_accum24hr_fhr_max: forecast hour maximum to verify for "ccpa_accum24hr" type (default: 180)
         precip1_ccpa_accum24hr_grid: verification grid for "ccpa_accum24hr" type; options are valid NCEP grids (default: G211)
