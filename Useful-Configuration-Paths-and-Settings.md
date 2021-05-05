@@ -34,7 +34,6 @@ To compare to the GFS version 16 data prior to it being in operations (prior 202
         model_dir_list="/gpfs/dell2/emc/verification/noscrub/emc.verif/global/archive"
         model_stat_dir_list="/gpfs/dell2/emc/modeling/noscrub/Mallory.Row/archive"
         model_file_format_list="pgbf{lead?fmt=%2H}.gfs.{init?fmt=%Y%m%d%H}.grib2"
-        model_hpss_dir_list=""
 
         g2g2_anom_truth_name_list="self_anl"
         g2g2_anom_gather_by_list="VSDB"
@@ -51,8 +50,6 @@ To compare to the GFS version 16 data prior to it being in operations (prior 202
         
         mapsda_gdas_model_file_format_list="pgbf{lead?fmt=%2H}.gdas.{init?fmt=%Y%m%d%H}.grib2"
         mapsda_gdas_anl_file_format_list="pgbanl.gdas.{valid?fmt=%Y%m%d%H}.grib2"
-        mapsda_ens_model_dir_list=""
-        mapsda_ens_model_file_format_list=""
 
 ### HERA (NOAA RDHPCS)
 
