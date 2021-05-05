@@ -125,3 +125,7 @@ Once the experiment is complete, a user will want to plot the statistical output
 Since the code was already checked out within the global workflow under sorc/verif-global.fd, users can use this copy. Users are also welcome to again checkout EMC_verif-global in another location and use that copy.
 
 Regardless of location of the EMC_verif-global being used. Users will need to set up a configuration file and run the code. Please see the standalone section on how to run and set up the configuration file at https://github.com/NOAA-EMC/EMC_verif-global/wiki/Standalone. 
+
+The generation of fit-to-obs graphics has not been incorporated into EMC_verif-global. Users can generate their graphics using the fit-to-obs plotting package. Once the graphics have been created and sent to RZDM, users can the script fit2obs/link_fit2obs.py that is located on in their web directory on RZDM. The script takes 3 runtime arguments: 1) path to Fit-to-Obs graphics, 2) experiment 1 name, and 3) experiment 2 name. The script will link to the fit-to-obs graphics for display on the website. Below is an example of running the script 
+
+    python link_fit2obs.py /home/www/emc/htdocs/gmb/emc.glopara/vsdb/v161rt1/fits fnl v161rt1
