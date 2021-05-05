@@ -1,5 +1,7 @@
 Below are useful paths and configuration settings users may need in setting up their configuration file. The settings are organized by machine.
 
+If certain files are missing on a machine that you need please contact Mallory Row at mallory.row@noaa.gov
+
 ### WCOSS_DELL_P3 (WCOSS Dells - Mars and Venus)
 
 To compare to the operational GFS version 16 data (2021 03 22 12Z to present) below are settings to use in your configuration file
