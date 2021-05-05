@@ -103,7 +103,40 @@ To compare to the GFS version 16 data prior to it being in operations (prior 202
 To compare to the operational GFS version 16 data (2021 03 22 12Z to present) below are settings to use in your configuration file
 
         model_list="gfs"
+        model_dir_list="/scratch1/NCEPDEV/global/Mallory.Row/archive"
+        model_stat_dir_list="/scratch1/NCEPDEV/global/Mallory.Row/archive"
+        model_file_format_list="pgbf{lead?fmt=%2H}.gfs.{init?fmt=%Y%m%d%H}"
+        model_hpss_dir_list="/NCEPPROD/hpssprod/runhistory"
+
+        g2g2_anom_truth_name_list="self_anl"
+        g2g2_anom_gather_by_list="VSDB"
+        g2g2_pres_truth_name_list="self_anl"
+        g2g2_pres_gather_by_list="VSDB"
+        g2g2_sfc_truth_name_list="self_f00"
+        g2g2_sfc_gather_by_list="VSDB"
+        g2g2_sc_mv_database_list="mv_gfs_grid2grid_metplus"
+
+        maps2d_anl_file_format_list="pgbanl.gfs.{valid?fmt=%Y%m%d%H}"
+        
+        mapsda_gdas_model_file_format_list="pgbf{lead?fmt=%2H}.gdas.{init?fmt=%Y%m%d%H}"
+        mapsda_gdas_anl_file_format_list="pgbanl.gdas.{valid?fmt=%Y%m%d%H}"
 
 To compare to the GFS version 16 data prior to it being in operations (prior 2021 03 22 12Z) below are settings to use in your configuration file
 
         model_list="gfsv16"
+        model_dir_list="/work/noaa/ovp/mrow/archive"
+        model_stat_dir_list="/work/noaa/ovp/mrow/archive"
+        model_file_format_list="pgbf{lead?fmt=%2H}.gfs.{init?fmt=%Y%m%d%H}.grib2"
+
+        g2g2_anom_truth_name_list="self_anl"
+        g2g2_anom_gather_by_list="VSDB"
+        g2g2_pres_truth_name_list="self_anl"
+        g2g2_pres_gather_by_list="VSDB"
+        g2g2_sfc_truth_name_list="self_f00"
+        g2g2_sfc_gather_by_list="VSDB"
+        g2g2_sc_mv_database_list="mv_gfsv16_grid2grid_metplus"
+
+        maps2d_anl_file_format_list="pgbanl.gfs.{valid?fmt=%Y%m%d%H}.grib2"
+        
+        mapsda_gdas_model_file_format_list="pgbf{lead?fmt=%2H}.gdas.{init?fmt=%Y%m%d%H}.grib2"
+        mapsda_gdas_anl_file_format_list="pgbanl.gdas.{valid?fmt=%Y%m%d%H}.grib2"
