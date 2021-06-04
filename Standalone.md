@@ -48,6 +48,7 @@ The "WEB SETTINGS" section is for settings related being able to display graphic
         webhost: hostname of the web server (default: emcrzdm.ncep.noaa.gov)
         webhostid: user ID on the web server (default: $USER)
         webdir: directory on the web server to send the webpage template and graphics to (default: /home/people/emc/www/htdocs/gmb/${webhostid}/METplus/TEST)
+        img_quality: quality/resolution of graphics; options: low, medium, high; low recommended if user is just viewing the images and for internal use, medium recommended if sharing with others and internal use, high recommended for use in journals or conference presentations and external use (default: low)
 
 The "METPLUS SETTINGS" section is for settings related to the versions and logging output for MET and METplus
 
