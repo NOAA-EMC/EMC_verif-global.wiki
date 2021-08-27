@@ -15,6 +15,7 @@ The first section contains switches for the verification cases that can be run. 
         RUN_PRECIP_STEP2: precipitation verification statistics graphics production (default: NO)
         RUN_SATELLITE_STEP1: satellite verification statistics production (default: NO)
         RUN_SATELLITE_STEP2: satellite verification statistics graphics production (default: NO)
+        RUN_FIT2OBS_PLOTS: fit-to-obs graphics production (default: NO)
         RUN_TROPCYC: tropical cyclone verification statistics graphics production (default: NO)
         RUN_MAPS2D: latitude-longitude and zonal mean graphics comparing variables amongst model forecasts and analyses (default: NO)
         RUN_MAPSDA: latitude-longitude and zonal mean graphics comparing variables for increments and ensemble mean and spread amongst models (default: NO)
@@ -263,6 +264,17 @@ The "SATELLITE STEP 2" section is for settings related to the satellite verifica
         sat2_ghrsst_ospo_geopolar_anl_sea_ice_thresh: number <=1 that was used in STEP1 for type "ghrsst_ospo_geopolar_anl" to distinguish sea-ice vs. non-sea-ice (default: 0.15)
         sat2_ghrsst_ospo_geopolar_anl_event_eq: et to "True" to equalize data across the models (i.e. compare available data) for "ghrsst_ospo_geopolar_anl" type; set to "False" to display all available data for "ghrsst_ospo_geopolar_anl" type (default: True)
         sat2_ghrsst_ospo_geopolar_anl_grid: verification grid for "ghrsst_ospo_geopolar_anl" type; options are valid NCEP grids (default: G003)
+
+The "FIT2OBS PLOTS" section is for settings related to the fit-to-observations graphics production
+
+        fit2obs_plots_expnlist: list of experiment names (default: fnl)
+        fit2obs_plots_expdlist: list of directories for the fits data (default: /gpfs/dell2/emc/verification/noscrub/emc.verif/global/archive/fit2obs)
+        fit2obs_plots_endianlist: list of endians of fits data; options are big, or little (default: little)
+        fit2obs_plots_cycle: forecast cycle to verify, only one cycle allowed (default: 00)
+        fit2obs_plots_oinc: increment in hours between observation verify times for timeout plots (default: 24)
+        fit2obs_plots_finc: increment in hours between forecast hours for timeout plots (default: 12)
+        fit2obs_plots_fmax: forecast hour maximum to show for timeout plots (default: 120)
+        fit2obs_plots_scrdir: path to the fit-to-observations source plotting code (default: /gpfs/dell6/emc/modeling/noscrub/Jack.Woollen/verify/plotfits.git)
 
 The "TROPCYC" section is for settings related to the tropical cyclone verification statistics graphics production
 
