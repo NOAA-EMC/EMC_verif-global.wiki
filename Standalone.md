@@ -132,15 +132,6 @@ The "GRID-TO-GRID STEP 2" section is for settings related to the grid-to-grid ve
         g2g2_sfc_event_eq: set to "True" to equalize data across the models (i.e. compare available data) for "sfc" type; set to "False" to display all available data for "sfc" type (default: True)
         g2g2_sfc_grid: verification grid for "sfc" type; options are valid NCEP grids (default: G002)
         g2g2_make_scorecard: set to "YES" to produce a scorecard between first two models in model_list; set to "NO" to not produce a scorecard between first two models in model_list (default: NO)
-        g2g2_sc_mv_database_list: list of database names on METviewer (default: mv_gfs_grid2grid_metplus_TEST)
-        g2g2_sc_valid_start_date: valid start date for the scorecard in YYYYMMDD format (default: 20190101)
-        g2g2_sc_valid_end_date: valid end date for the scorecard in YYYYMMDD format (default: 20190105)
-        g2g2_sc_fcyc_list: list of two digit initialization hours for the scorecard (default: 00)
-        g2g2_sc_vhr_list: list of two digit valid hours for the scorecard (default: 00)
-
-        **** IMPORTANT NOTES ABOUT THE SCORECARD AND METVIEWER AWS ****
-        1. A user MUST have an account on METviewer AWS to be able to create a scorecard. If you do not have an account and would like one please email Perry.Shafran@noaa.gov.
-        2. The MET .stat files must have been previously loaded on to METviewer in the listed databases to produce a scorecard.
 
 The "GRID-TO-OBS STEP 1" section is for settings related to the grid-to-observations verification statistics production
 
