@@ -18,7 +18,6 @@ To compare to the operational GFS version 16 data (2021 03 22 12Z to present) be
         g2g2_pres_gather_by_list="VSDB"
         g2g2_sfc_truth_name_list="self_f00"
         g2g2_sfc_gather_by_list="VSDB"
-        g2g2_sc_mv_database_list="mv_gfs_grid2grid_metplus"
 
         tropcyc_model_atcf_name_list="AVNO"
         tropcyc_model_file_format_list="ADECK"
@@ -43,7 +42,6 @@ To compare to the GFS version 16 data prior to it being in operations (prior 202
         g2g2_pres_gather_by_list="VSDB"
         g2g2_sfc_truth_name_list="self_f00"
         g2g2_sfc_gather_by_list="VSDB"
-        g2g2_sc_mv_database_list="mv_gfsv16_grid2grid_metplus"
 
         tropcyc_model_atcf_name_list="GFSV"
         tropcyc_model_file_format_list="atcfunix.gfs.{init?fmt=%Y%m%d%H}"
@@ -69,7 +67,6 @@ To compare to the operational GFS version 16 data (2021 03 22 12Z to present) be
         g2g2_pres_gather_by_list="VSDB"
         g2g2_sfc_truth_name_list="self_f00"
         g2g2_sfc_gather_by_list="VSDB"
-        g2g2_sc_mv_database_list="mv_gfs_grid2grid_metplus"
 
         maps2d_anl_file_format_list="pgbanl.gfs.{valid?fmt=%Y%m%d%H}"
         
@@ -91,7 +88,6 @@ To compare to the GFS version 16 data prior to it being in operations (prior 202
         g2g2_pres_gather_by_list="VSDB"
         g2g2_sfc_truth_name_list="self_f00"
         g2g2_sfc_gather_by_list="VSDB"
-        g2g2_sc_mv_database_list="mv_gfsv16_grid2grid_metplus"
 
         maps2d_anl_file_format_list="pgbanl.gfs.{valid?fmt=%Y%m%d%H}.grib2"
         
@@ -114,7 +110,6 @@ To compare to the operational GFS version 16 data (2021 03 22 12Z to present) be
         g2g2_pres_gather_by_list="VSDB"
         g2g2_sfc_truth_name_list="self_f00"
         g2g2_sfc_gather_by_list="VSDB"
-        g2g2_sc_mv_database_list="mv_gfs_grid2grid_metplus"
 
         maps2d_anl_file_format_list="pgbanl.gfs.{valid?fmt=%Y%m%d%H}"
         
@@ -134,7 +129,6 @@ To compare to the GFS version 16 data prior to it being in operations (prior 202
         g2g2_pres_gather_by_list="VSDB"
         g2g2_sfc_truth_name_list="self_f00"
         g2g2_sfc_gather_by_list="VSDB"
-        g2g2_sc_mv_database_list="mv_gfsv16_grid2grid_metplus"
 
         maps2d_anl_file_format_list="pgbanl.gfs.{valid?fmt=%Y%m%d%H}.grib2"
         
