@@ -278,7 +278,9 @@ The "TROPCYC" section is for settings related to the tropical cyclone verificati
         tropcyc_fhr_max: forecast hour maximum to verify/plot (default: 168)
         tropcyc_model_file_format_list: list of template of the track model file; this overrides model_file_format; the template matches the index in model_list; to use the NHC ADECK file use "ADECK" (default: ADECK)
         tropcyc_stat_list: list of statistics from MET's tc_stat to plot; see MET's README_TC for examples (default: TI)
-        tropcyc_storm_level_list: list of TC development levels to verify; column TY, see https://www.nrlmry.navy.mil/atcf_web/docs/database/new/abrdeck.html (default: TD TS HU SD SS TY ST)
+        tropcyc_init_storm_level_list: list of TC development levels to verify (for initialization times); column TY, see https://www.nrlmry.navy.mil/atcf_web/docs/database/new/abrdeck.html (default: TD TS HU SD SS TY ST)
+        tropcyc_init_storm_level_list: list of TC development levels to verify (for valid times); column TY, see https://www.nrlmry.navy.mil/atcf_web/docs/database/new/abrdeck.html (default: TD TS HU SD SS TY ST DB)
+        tropcyc_plot_CI_bars: plot model confidence intervals on plot (YES) or not (NO) (default: YES)
 
 The "MAPS2D" section is for settings related to the latitude-longitude and zonal mean graphics comparing variables amongst model forecasts and analyses
 
