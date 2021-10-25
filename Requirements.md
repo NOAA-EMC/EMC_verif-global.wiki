@@ -33,5 +33,5 @@ EMC_verif-global is supported on the following machines:
 * WCOSS-Cray (Luna and Surge)
 * Hera
 * Orion
-* Jet
 * S4
+* Jet
