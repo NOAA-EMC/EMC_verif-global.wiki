@@ -75,7 +75,7 @@ Finally, each verification case/switch has its own section of settings specifica
 The "GRID-TO-GRID STEP 1" section is for settings related to the grid-to-grid verification statistics production
 
         g2g1_type_list: list of grid-to-grid verification types to run; options: anom, pres, sfc (default: anom pres sfc)
-        g2g1_anom_truth_name: truth to use for "anom" type; options: self_anl, self_f00, gfs_anl, gfs_f00 #####    g2g1_[type]_truth_name:             analysis type to compare models to: self_anl, self_f00, gfs_anl, gfs_f00, gdas_anl, gdas_f00, ecm_f00, common_anl (mean of gfs anl, ecm f00, cmc f00, ukm f00), common_f00 (mean of gfs f00, ecm f00, cmc f00, ukm f00), model_mean (mean of list files)  (default: self_anl)
+        g2g1_anom_truth_name: truth to use for "anom" type; options: self_anl, self_f00, gfs_anl, gfs_f00, gdas_anl, gdas_f00, ecm_f00, common_anl (mean of gfs anl, ecm f00, cmc f00, ukm f00), common_f00 (mean of gfs f00, ecm f00, cmc f00, ukm f00), model_mean (mean of list files)  (default: self_anl)
         g2g1_anom_truth_file_format_list: template of the truth file for "anom" type; the template matches the index in model_list (default: pgbanl.gfs.{valid?fmt=%Y%m%d%H}.grib2)
         g2g1_anom_fcyc_list: list of two digit initialization hours for "anom" type (default: 00)
         g2g1_anom_vhr_list: list of two digit valid hours for "anom" type (default: 00)
@@ -83,7 +83,7 @@ The "GRID-TO-GRID STEP 1" section is for settings related to the grid-to-grid ve
         g2g1_anom_fhr_max: forecast hour maximum to verify for "anom" type (default: 384)
         g2g1_anom_grid: verification grid for "anom" type; options are valid NCEP grids (default: G002)
         g2g1_anom_gather_by: how to gather/organize the MET .stat files for the archive for "anom" type; options are VALID, INIT, VSDB (default: VSDB)
-        g2g1_pres_truth_name: truth to use for "pres" type; options: self_anl, self_f00, gfs_anl, gfs_f00 (default: self_anl)
+        g2g1_pres_truth_name: truth to use for "pres" type; options: self_anl, self_f00, gfs_anl, gfs_f00, gdas_anl, gdas_f00, ecm_f00, common_anl (mean of gfs anl, ecm f00, cmc f00, ukm f00), common_f00 (mean of gfs f00, ecm f00, cmc f00, ukm f00), model_mean (mean of list files)
         g2g1_pres_truth_file_format_list: template of the truth file for "pres" type; the template matches the index in model_list (default: pgbanl.gfs.{valid?fmt=%Y%m%d%H}.grib2)
         g2g1_pres_fcyc_list: list of two digit initialization hours for "pres" type (default: 00)
         g2g1_pres_vhr_list: list of two digit valid hours for "pres" type (default: 00)
@@ -91,7 +91,7 @@ The "GRID-TO-GRID STEP 1" section is for settings related to the grid-to-grid ve
         g2g1_pres_fhr_max: forecast hour maximum to verify for "pres" type (default: 384)
         g2g1_pres_grid: verification grid for "pres" type; options are valid NCEP grids (default: G002)
         g2g1_pres_gather_by: how to gather/organize the MET .stat files for the archive for "pres" type; options are VALID, INIT, VSDB (default: VSDB)
-        g2g1_sfc_truth_name: truth to use for "sfc" type (default: self_f00)
+        g2g1_sfc_truth_name: truth to use for "sfc" type; options: self_anl, self_f00, gfs_anl, gfs_f00, gdas_anl, gdas_f00, ecm_f00, common_anl (mean of gfs anl, ecm f00, cmc f00, ukm f00), common_f00 (mean of gfs f00, ecm f00, cmc f00, ukm f00), model_mean (mean of list files) (default: self_f00)
         g2g1_sfc_truth_file_format_list: template of the truth file for "sfc" type; the template matches the index in model_list (default: pgbf00.gfs.{valid?fmt=%Y%m%d%H}.grib2)
         g2g1_sfc_fcyc_list: list of two digit initialization hours for "sfc" type (default: 00)
         g2g1_sfc_vhr_list: list of two digit valid hours for "sfc" type (default: 00)
