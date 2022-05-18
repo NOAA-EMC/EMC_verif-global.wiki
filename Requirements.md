@@ -31,6 +31,7 @@ EMC_verif-global depends on the following prerequisities to be available on the 
 EMC_verif-global is supported on the following machines:
 * WCOSS-Dell (Mars and Venus)
 * WCOSS-Cray (Luna and Surge)
+* WCOSS2 (Cactus and Dogwood)
 * Hera
 * Orion
 * S4
