@@ -1,4 +1,4 @@
-EMC_verif-global has been connected within the Global Workflow to generate statistics for a user's experiment, once the experiment is completed users can run EMC_verif-global outside of the workflow to generate graphics and display them on RZDM.
+EMC_verif-global has been connected within the Global Workflow to generate statistics for a user's experiment, once the experiment is completed users can run EMC_verif-global outside of the workflow to generate graphics and display them on RZDM. A walk through presentation can be found at https://docs.google.com/presentation/d/1-XsqvaGhvJqbmhRrdCp8VZmRepa4Pedd/edit#slide=id.p1.
 
 ### First - Computation of Statistics - Run Within the Global Workflow
 The scripts, configuration files, and settings below are what are and found in the global workflow (https://github.com/NOAA-EMC/global-workflow) not in EMC_verif-global
